@@ -1,0 +1,81 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: green;
+  color: black;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Heading animation */
+.animate-heading {
+  animation: slideFadeIn 1s ease forwards;
+}
+
+/* Ingredients list animation */
+.animate-list {
+  display: inline-block;
+  text-align: left;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  animation: scaleUp 1s ease forwards;
+  animation-delay: 0.5s;  /* start iets later */
+  opacity: 0;             /* start onzichtbaar */
+}
+
+/* Footer animation */
+.animate-footer {
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  margin-top: 30px;
+  display: inline-block; /* nodig voor rotatie */
+  
+  /* Animatie instellen */
+  animation: spin 5s linear infinite; 
+}
+
+
+/* Animations keyframes */
+@keyframes slideFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
